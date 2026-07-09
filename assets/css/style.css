@@ -1,0 +1,61 @@
+html{
+    scroll-behavior: smooth;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+
+    background:#f5f7fb;
+
+}
+
+.navbar{
+
+    box-shadow:0 5px 20px rgba(0,0,0,.08);
+
+}
+
+.hero{
+
+    min-height:90vh;
+
+    display:flex;
+
+    align-items:center;
+
+    background:linear-gradient(135deg,#0d6efd,#6f42c1);
+
+    color:white;
+
+}
+
+.hero h1{
+
+    font-size:55px;
+
+    font-weight:700;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    margin-top:20px;
+
+}
+
+.btn-custom{
+
+    padding:12px 30px;
+
+    border-radius:30px;
+
+}
